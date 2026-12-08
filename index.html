@@ -6,19 +6,20 @@
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f4f4ef" media="(prefers-color-scheme: light)">
-    <title>TL;Pinch — Kaizōsha</title>
-    <meta name="description" content="TL;Pinch summarizes the web page you are reading in Safari when you pinch, on your iPhone or iPad, with Apple Intelligence.">
+    <title>TL;Pinch — Pinch to summarize web pages in Safari</title>
+    <meta name="description" content="TL;Pinch is an iPhone and iPad app that summarizes the web page you are reading in Safari when you pinch, and explains selected text, on your device with Apple Intelligence.">
     <meta name="author" content="Kaizōsha">
     <meta name="creator" content="Kaizōsha">
     <meta name="publisher" content="Kaizōsha">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="application-name" content="TL;Pinch">
+    <meta name="apple-itunes-app" content="app-id=6826432477">
     <link rel="icon" type="image/png" sizes="1024x1024" href="/icon.png?v=7654862f48">
     <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg?v=f5e8ac2542">
     <link rel="apple-touch-icon" href="/icon.png?v=7654862f48">
     <link rel="manifest" href="/site.webmanifest?v=20261208">
     <link rel="canonical" href="https://tlpinch.kaizosha.org/">
-    <meta property="og:title" content="TL;Pinch — Kaizōsha">
+    <meta property="og:title" content="TL;Pinch — Pinch to summarize web pages in Safari">
     <meta property="og:description" content="Pinch a web page in Safari for a summary, or select a passage to have it explained. It runs on your device with Apple Intelligence.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tlpinch.kaizosha.org/">
@@ -31,7 +32,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="The expanded TL;Pinch product cell inside Kaizōsha's two-tone framed canvas">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="TL;Pinch — Kaizōsha">
+    <meta name="twitter:title" content="TL;Pinch — Pinch to summarize web pages in Safari">
     <meta name="twitter:description" content="Pinch a web page in Safari for a summary, or select a passage to have it explained. It runs on your device with Apple Intelligence.">
     <meta name="twitter:image" content="https://tlpinch.kaizosha.org/assets/media/social/tlpinch-social-card.png">
     <meta name="twitter:image:alt" content="The expanded TL;Pinch product cell inside Kaizōsha's two-tone framed canvas">
@@ -40,18 +41,95 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "MobileApplication",
-        "name": "TL;Pinch",
-        "description": "Pinch a web page in Safari for a summary, or select a passage to have it explained. It runs on your device with Apple Intelligence.",
-        "url": "https://tlpinch.kaizosha.org/",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "iOS 26 or later; iPadOS 26 or later",
-        "softwareVersion": "1.0",
-        "author": {
-          "@type": "Organization",
-          "name": "Kaizōsha",
-          "url": "https://kaizosha.org/"
-        }
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://tlpinch.kaizosha.org/#website",
+            "url": "https://tlpinch.kaizosha.org/",
+            "name": "TL;Pinch",
+            "alternateName": [
+              "TLPinch",
+              "TL Pinch"
+            ],
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://kaizosha.org/#organization"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://tlpinch.kaizosha.org/#webpage",
+            "url": "https://tlpinch.kaizosha.org/",
+            "name": "TL;Pinch — Pinch to summarize web pages in Safari",
+            "description": "TL;Pinch is an iPhone and iPad app that summarizes the web page you are reading in Safari when you pinch, and explains selected text, on your device with Apple Intelligence.",
+            "dateModified": "2026-12-08",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://tlpinch.kaizosha.org/#website"
+            },
+            "about": {
+              "@id": "https://tlpinch.kaizosha.org/#app"
+            },
+            "breadcrumb": {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Kaizōsha",
+                  "item": "https://kaizosha.org/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "TL;Pinch",
+                  "item": "https://tlpinch.kaizosha.org/"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://tlpinch.kaizosha.org/#app",
+            "name": "TL;Pinch",
+            "alternateName": "TLPinch",
+            "description": "Pinch a web page in Safari for a summary, or select a passage to have it explained. It runs on your device with Apple Intelligence.",
+            "url": "https://tlpinch.kaizosha.org/",
+            "applicationCategory": "UtilitiesApplication",
+            "applicationSubCategory": "Safari extension",
+            "operatingSystem": "iOS 26 or later; iPadOS 26 or later",
+            "softwareVersion": "1.0",
+            "softwareRequirements": "An iPhone or iPad that supports Apple Intelligence",
+            "isAccessibleForFree": false,
+            "countryOfOrigin": {
+              "@type": "Country",
+              "name": "India"
+            },
+            "featureList": [
+              "Summarize the web page open in Safari with a pinch",
+              "Explain a selected passage with context from the page",
+              "On-device generation with Apple Intelligence",
+              "Works offline on pages already loaded",
+              "Adjustable style, warmth, enthusiasm, emoji, and custom instructions",
+              "No account, advertising, analytics, or tracking"
+            ],
+            "image": "https://tlpinch.kaizosha.org/assets/media/social/tlpinch-social-card.png",
+            "termsOfService": "https://tlpinch.kaizosha.org/terms",
+            "author": {
+              "@id": "https://kaizosha.org/#organization"
+            },
+            "publisher": {
+              "@id": "https://kaizosha.org/#organization"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://kaizosha.org/#organization",
+            "name": "Kaizōsha",
+            "legalName": "Kaizosha Private Limited",
+            "url": "https://kaizosha.org/"
+          }
+        ]
       }
     </script>
     <link rel="stylesheet" href="/assets/styles/brand.css?v=4722d669ef">
