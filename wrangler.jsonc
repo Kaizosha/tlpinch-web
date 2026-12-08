@@ -1,0 +1,9 @@
+{
+  "name": "tlpinch-web",
+  "compatibility_date": "2026-12-08",
+  "assets": { "directory": ".", "not_found_handling": "404-page", "html_handling": "auto-trailing-slash" },
+  "routes": [{ "pattern": "tlpinch.kaizosha.org", "custom_domain": true }],
+  "observability": {
+    "enabled": false
+  }
+}
