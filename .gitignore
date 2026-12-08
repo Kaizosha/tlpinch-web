@@ -46,3 +46,6 @@ work/
 # Temporary files
 *.tmp
 *.temp
+
+# Cloudflare CLI state
+.wrangler/
