@@ -1,0 +1,85 @@
+.brand-lockup {
+  display: inline-flex;
+  color: currentColor;
+  text-decoration: none;
+}
+
+.brand-lockup__mark {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  color: currentColor;
+}
+
+.brand-lockup__unit {
+  display: flex;
+  width: 30px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.brand-lockup__bar {
+  width: 30px;
+  height: 90px;
+  background: currentColor;
+}
+
+.brand-lockup__glyph {
+  margin-top: 5px;
+  min-height: 24px;
+  color: currentColor;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  unicode-bidi: isolate;
+  white-space: nowrap;
+}
+
+.brand-lockup__glyph[data-brand-token-width="wide"] {
+  font-size: 17px;
+  letter-spacing: -0.04em;
+}
+
+.brand-lockup__glyph[data-brand-token-width="extra-wide"] {
+  font-size: 14px;
+  letter-spacing: -0.06em;
+}
+
+.brand-lockup__glyph[data-brand-token-width="ultra-wide"] {
+  font-size: 10px;
+  letter-spacing: -0.08em;
+}
+
+@media (max-width: 640px) {
+  .brand-lockup__mark {
+    gap: 10px;
+  }
+
+  .brand-lockup__bar {
+    width: 20px;
+    height: 60px;
+  }
+
+  .brand-lockup__unit {
+    width: 20px;
+  }
+
+  .brand-lockup__glyph {
+    margin-top: 4px;
+    min-height: 16px;
+    font-size: 16px;
+  }
+
+  .brand-lockup__glyph[data-brand-token-width="wide"] {
+    font-size: 11px;
+  }
+
+  .brand-lockup__glyph[data-brand-token-width="extra-wide"] {
+    font-size: 9px;
+  }
+
+  .brand-lockup__glyph[data-brand-token-width="ultra-wide"] {
+    font-size: 6.5px;
+  }
+}

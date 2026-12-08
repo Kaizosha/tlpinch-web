@@ -1,0 +1,24 @@
+{
+  "name": "TL;Pinch by Kaizōsha",
+  "short_name": "TL;Pinch",
+  "description": "Pinch a web page in Safari for a summary, on your iPhone or iPad, with Apple Intelligence.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
