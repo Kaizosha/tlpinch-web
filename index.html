@@ -62,7 +62,7 @@
             "url": "https://tlpinch.kaizosha.org/",
             "name": "TL;Pinch — Pinch to summarize web pages in Safari",
             "description": "TL;Pinch is an iPhone and iPad app that summarizes the web page you are reading in Safari when you pinch, and explains selected text, on your device with Apple Intelligence.",
-            "dateModified": "2026-12-08",
+            "dateModified": "2026-12-10",
             "inLanguage": "en",
             "isPartOf": {
               "@id": "https://tlpinch.kaizosha.org/#website"
@@ -147,22 +147,28 @@
       id="main-content"
       data-file="TL;PINCH / README.md"
       data-active-product="TL;Pinch"
-      data-default-slot="top-left"
-      data-active-slot="top-left"
+      data-default-slot="bottom-left"
+      data-active-slot="bottom-left"
       tabindex="-1"
       aria-labelledby="product-title"
     >
       <header class="home-toolbar">
         <span class="home-toolbar__file" aria-hidden="true">[ TL;PINCH / README.md ]</span>
         <nav class="home-pagination product-return" aria-label="Product navigation">
-          <a href="https://morph.kaizosha.org/" data-product-previous aria-label="Open the previous Kaizōsha product, Morph">[ PREV ]</a>
+          <a href="https://sekai.kaizosha.org/" data-product-previous aria-label="Open the previous Kaizōsha product, Sekai">[ PREV ]</a>
           <span aria-hidden="true">/</span>
           <a href="https://together.kaizosha.org/" data-product-next aria-label="Open the next Kaizōsha product, Together">[ NEXT ]</a>
         </nav>
       </header>
 
       <div class="home-products has-active" role="list" aria-label="Kaizōsha products">
-        <article class="product-cell is-active" data-product-slot="top-left" role="listitem">
+        <article class="product-cell" data-product-slot="top-left" role="listitem" aria-hidden="true">
+          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">ModScan</span></h2></div>
+        </article>
+        <article class="product-cell" data-product-slot="top-right" role="listitem" aria-hidden="true">
+          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Sekai</span></h2></div>
+        </article>
+        <article class="product-cell is-active" data-product-slot="bottom-left" role="listitem">
           <div
             class="product-cell__content product-scroll"
             id="tlpinch-detail"
@@ -175,7 +181,7 @@
                 <span class="product-cell__name">TL;Pinch</span>
               </h1>
               <div class="product-cell__detail" id="product-detail-tlpinch">
-                <p class="product-cell__eyebrow" aria-hidden="true">product / 07</p>
+                <p class="product-cell__eyebrow" aria-hidden="true">product / 03</p>
                 <p class="product-cell__description">
                   Pinch a web page in Safari for a summary, or select a passage to have it explained. It runs on your device with Apple Intelligence.
                 </p>
@@ -193,12 +199,12 @@
                 <p class="product-section__index" aria-hidden="true">01 / ABOUT</p>
                 <h2 class="product-section__title" id="about-title">About</h2>
                 <p>
-                  Pinch to see less, know more. TL;Pinch is an iPhone and iPad app with a Safari extension. Pinch inward on an article and it opens a short summary. Select a passage first and it explains that passage instead.
+                  Pinch to see less, know more. TL;Pinch is an iPhone and iPad app with a Safari extension. Pinch inward on an article and it opens a short summary, in a sheet on iPhone and a popover on iPad. Select a passage first and it explains that passage instead.
                 </p>
                 <p>Made in India by Kaizōsha.</p>
                 <ol class="product-steps">
                   <li>Open TL;Pinch and tap Enable in Safari. Turn the extension on and allow the websites you want.</li>
-                  <li>Load an article in Safari and pinch inward with two fingers.</li>
+                  <li>Load an article in Safari and pinch inward with two fingers. You can also open TL;Pinch from Safari's extensions menu.</li>
                   <li>Read the short introduction, then open the topics and their supporting details.</li>
                   <li>Select a passage and pinch again to have it explained with context from the page.</li>
                 </ol>
@@ -225,8 +231,12 @@
                     <dd>Choose a style, set warmth, enthusiasm, and emoji, and add your own instructions. These shape the wording. The facts still come from the page.</dd>
                   </div>
                   <div>
+                    <dt>Appearance and haptics</dt>
+                    <dd>Follow the system appearance or choose Light or Dark. On iPhone, turn haptics on or off for the opening animation, the logo, and sheets.</dd>
+                  </div>
+                  <div>
                     <dt>Languages</dt>
-                    <dd>The app is available in English and 22 other languages. Summaries depend on the languages Apple Intelligence supports on your device.</dd>
+                    <dd>The app and its extension are available in English and 22 other languages. Summaries depend on the languages Apple Intelligence supports on your device.</dd>
                   </div>
                   <div>
                     <dt>Requirements</dt>
@@ -251,7 +261,7 @@
                   TL;Pinch does not collect personal data. The app has no account, advertising, analytics, tracking, or crash-report upload. Kaizōsha does not receive the pages you read, the text you select, your summaries, or your preferences.
                 </p>
                 <p>
-                  Page text goes only to Apple's on-device model. Summaries are not saved to storage, and your preferences stay on your device.
+                  Page text goes only to Apple's on-device model. Summaries are not saved to storage, and your preferences stay on your device. The app also keeps a count of finished summaries and of the days you used it, only to decide when to show Apple's rating prompt. The counts stay on your device too.
                 </p>
                 <p class="product-section__action">
                   <a href="/privacy">[ READ THE TL;PINCH PRIVACY NOTICE → ]</a>
@@ -262,15 +272,8 @@
             </div>
           </div>
         </article>
-
-        <article class="product-cell" data-product-slot="top-right" role="listitem" aria-hidden="true">
-          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Together</span></h2></div>
-        </article>
-        <article class="product-cell" data-product-slot="bottom-left" role="listitem" aria-hidden="true">
-          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Sekai</span></h2></div>
-        </article>
         <article class="product-cell" data-product-slot="bottom-right" role="listitem" aria-hidden="true">
-          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Morph</span></h2></div>
+          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Together</span></h2></div>
         </article>
       </div>
 
@@ -303,7 +306,7 @@
         </nav>
         <span class="home-statusbar__end">
           <span data-language-slot></span>
-          <span class="home-statusbar__product" aria-hidden="true">007 / TL;PINCH / v1.0</span>
+          <span class="home-statusbar__product" aria-hidden="true">003 / TL;PINCH / v1.0</span>
         </span>
       </footer>
     </main>
